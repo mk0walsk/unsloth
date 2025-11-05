@@ -73,7 +73,7 @@ DEVICE_COUNT : int = get_device_count()
 # Check blocksize for 4bit -> 64 for CUDA, 128 for AMD
 # If AMD, we cannot load pre-quantized models for now :(
 ALLOW_PREQUANTIZED_MODELS : bool = True
-# HSA_STATUS_ERROR_EXCEPTION checks - sometimes AMD fails for BnB
+# HAS_STATUS_ERROR_EXCEPTION checks - sometimes AMD fails for BnB
 ALLOW_BITSANDBYTES : bool = True
 if DEVICE_TYPE == "hip":
     try:
